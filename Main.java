@@ -26,5 +26,8 @@ public class Main {
         
         Car[] toyotaCars = getCarByBrend(cars, "Toyota");
         System.out.println("Найдено Toyota: " + toyotaCars.length);
+
+        Car[] hondaCars = getCarByBrend(cars, "Honda");
+        System.out.println("Найдено Honda: " + hondaCars.length);
     }
 }
