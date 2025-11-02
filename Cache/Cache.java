@@ -32,4 +32,8 @@ public class Cache<T>{
     public boolean boolexists(T item){
         return cache.contains(item);
     }
+
+    public T getFirst(){
+        return cache.isEmpty() ? null : cache.get(0);
+    }
 }
