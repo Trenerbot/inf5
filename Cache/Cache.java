@@ -24,4 +24,8 @@ public class Cache<T>{
     public void add(T item){
         addelement(item);
     }
+
+    public boolean boolexists(T item){
+        return cache.remove(item);
+    }
 }
