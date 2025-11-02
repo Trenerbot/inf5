@@ -40,4 +40,8 @@ public class Cache<T>{
     public T getLast(){
         return cache.isEmpty() ? null : cache.get(cache.size() - 1);
     }
+
+    public T getItemByIndex(int i){
+        return (i < 0 || i >= cache.size()) ? null : cache.get(i);
+    }
 }
