@@ -1,0 +1,23 @@
+import java.util.ArrayList;
+
+public class Cache<T>{
+    public int n;
+    public ArrayList<T> cache;
+
+    public Cache(int n){
+        if (n >= 1) {
+            this.n = n;
+            this.cache = new ArrayList<T>(n);
+        }
+        else {
+            throw new IllegalArgumentException("n <= 0");
+        }
+    }
+
+    public void addelement(T element) {
+        if(cache.size() >= n){
+            cache.remove(0);
+        }
+        cache.add(element);
+    }
+}
