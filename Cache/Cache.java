@@ -20,4 +20,8 @@ public class Cache<T>{
         }
         cache.add(element);
     }
+
+    public void add(T item){
+        addelement(item);
+    }
 }
