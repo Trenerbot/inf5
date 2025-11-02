@@ -25,7 +25,11 @@ public class Cache<T>{
         addelement(item);
     }
 
-    public boolean boolexists(T item){
+    public boolean boolremove(T item){
         return cache.remove(item);
+    }
+
+    public boolean boolexists(T item){
+        return cache.contains(item);
     }
 }
